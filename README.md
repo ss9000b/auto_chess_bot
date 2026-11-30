@@ -162,5 +162,5 @@ This repository is a standalone archive of a collaborative university robotics p
 
 ### Collaborators
 
-- **Bryan Lee** ([@bryanlee6722](https://github.com/bryanlee6722)) — Computer vision & move detection pipeline (`camera_bridge_node.py`, `camera_node.py`, `detection_node.py`, `vision_control_node.py`, `calibration.py`), Stockfish/ROS 2 integration (`chess_brain_test.py`), and mapper/URDF debugging
-- **ALRIGHT0116** ([@ALRIGHT0116](https://github.com/ALRIGHT0116)) — Original repository setup and maintenance, Dynamixel motor speed/driver tuning (`ax12_driver.py`), motion angle-transition handling (`motor_publisher.py`), mapping test utilities (`mapper_test.py`), and vision/calibration integration
+- **Bryan Lee** ([@bryanlee6722](https://github.com/bryanlee6722)) 
+- **ALRIGHT0116** ([@ALRIGHT0116](https://github.com/ALRIGHT0116))
