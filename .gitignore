@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Backups & editor files
+*.backup
+*.bak
+*~
+.vscode/
+.idea/
+.DS_Store
