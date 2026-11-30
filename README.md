@@ -3,6 +3,7 @@
 An end-to-end autonomous physical chess robot built with **ROS 2**, **OpenCV**, **Stockfish**, and a custom **4-DOF Dynamixel AX-12A** manipulator. The system observes a physical chessboard via an overhead camera, detects human moves on each turn, computes optimal responses using the Stockfish engine, solves analytical inverse kinematics, and physically executes moves on the board—including captures, castling, and pawn promotions.
 
 https://www.youtube.com/watch?v=ObDoO_6S4kY
+
 ---
 
 ## System Architecture
