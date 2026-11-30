@@ -162,5 +162,5 @@ This repository is a standalone archive of a collaborative university robotics p
 
 ### Collaborators
 
-- **Bryan Lee** ([@bryanlee6722](https://github.com/bryanlee6722)) 
-- **ALRIGHT0116** ([@ALRIGHT0116](https://github.com/ALRIGHT0116))
+- **Bryan Lee** ([@bryanlee6722](https://github.com/bryanlee6722)) **이현수**
+- **ALRIGHT0116** ([@ALRIGHT0116](https://github.com/ALRIGHT0116)) **박성우**
