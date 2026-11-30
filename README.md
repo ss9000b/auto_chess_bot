@@ -153,9 +153,14 @@ source install/setup.bash
 
 ## Project Context & Contributions
 
-This repository is a standalone archive of a collaborative university robotics project (**ROBOT-ARM**). Key personal contributions include:
+This repository is a standalone archive of a collaborative university robotics project ([ALRIGHT0116/ROBOT-ARM](https://github.com/ALRIGHT0116/ROBOT-ARM)). Key personal contributions include:
 - Designing and implementing the 2-link analytical inverse kinematics and chessboard-to-motor coordinate mapper (`chess_mapper.py`)
 - Developing the multi-threaded pick-and-place motion sequencer supporting captures, castling, and promotions (`motor_publisher.py`)
 - Building the Dynamixel AX-12A serial driver, hardware feedback loop, and simulation fallback (`ax12_driver.py`, `motor_node.py`)
 - Modeling the robot arm in URDF/Xacro and integrating RViz2 visualization (`urdf/`, `rviz_bridge.py`)
 - Integrating the end-to-end ROS 2 system with the interactive chess timer and camera pipeline (`chess_timer.py`)
+
+### Collaborators
+
+- **Bryan Lee** ([@bryanlee6722](https://github.com/bryanlee6722)) — Computer vision & move detection pipeline (`camera_bridge_node.py`, `camera_node.py`, `detection_node.py`, `vision_control_node.py`, `calibration.py`), Stockfish/ROS 2 integration (`chess_brain_test.py`), and mapper/URDF debugging
+- **ALRIGHT0116** ([@ALRIGHT0116](https://github.com/ALRIGHT0116)) — Original repository setup and maintenance, Dynamixel motor speed/driver tuning (`ax12_driver.py`), motion angle-transition handling (`motor_publisher.py`), mapping test utilities (`mapper_test.py`), and vision/calibration integration
